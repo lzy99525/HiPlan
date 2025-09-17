@@ -1,0 +1,1 @@
+# Prompt templates for milestone guidance and hint generation

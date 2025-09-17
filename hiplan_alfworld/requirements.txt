@@ -1,0 +1,23 @@
+# HiPlan ALFWorld Requirements
+# Core dependencies for the HiPlan method
+
+# ALFWorld environment
+alfworld
+
+# LLM API
+openai>=1.0.0
+
+# Machine Learning
+torch>=1.8.0
+numpy>=1.20.0
+sentence-transformers>=2.0.0
+
+# Utilities
+tqdm>=4.60.0
+pyyaml>=5.4.0
+scipy>=1.7.0
+
+# Development
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.9.0
